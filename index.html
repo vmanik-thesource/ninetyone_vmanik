@@ -97,6 +97,14 @@ header.top{display:flex;justify-content:space-between;align-items:center;gap:16p
 .portrait{margin:0;justify-self:end;position:relative}
 .portrait img{display:block;width:300px;height:auto;border-radius:4px;box-shadow:16px 16px 0 var(--violet)}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.portrait{justify-self:start;order:-1}.portrait img{width:180px;box-shadow:10px 10px 0 var(--violet)}}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:st}
+.steps li{counter-increment:st;border-top:2px solid var(--violet);padding-top:16px}
+.steps li::before{content:counter(st);display:block;font-size:2.2rem;font-weight:300;color:var(--violet);line-height:1;margin-bottom:10px}
+.steps h3{margin-bottom:8px}
+.steps p{font-size:.97rem;margin:0}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
 /* Lens + timeline */
 section{padding:56px 0;border-top:1px solid var(--line)}
 .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:end;margin-bottom:28px}
@@ -162,6 +170,7 @@ footer{color:var(--muted);font-size:.88rem;padding:0 0 40px}
   <header class="top">
     <a class="mark" href="#">Vikash Manik</a>
     <nav aria-label="Sections">
+      <a href="#approach">Approach</a>
       <a href="#lifecycle">Lifecycle</a>
       <a href="#career">Career</a>
       <a href="#credentials">Credentials</a>
@@ -190,13 +199,13 @@ footer{color:var(--muted);font-size:.88rem;padding:0 0 40px}
 </svg>
       <div class="hero-grid">
       <div class="hero-text">
-      <h1>Human Capital transformation that pays back.</h1>
-      <p class="lede">20+ years in JSE-listed and multinational groups: Omnia, MultiChoice, MTN, Nedbank, ABB and Grindrod. I own the employee lifecycle end to end. I diagnose the business problem first, then design the organisation, process and technology that pay back in cost, employee experience and compliance.</p>
+      <h1>Early results. Platforms that last.</h1>
+      <p class="lede">Human Capital enablement executive with 20+ years in JSE-listed and multinational groups: Omnia, MultiChoice, MTN, Nedbank, ABB and Grindrod. I simplify before I automate: I ask why each process exists, remove what adds no value, then apply the right technology. I deliver visible results early, inside a phased roadmap that sticks, and keep people operations running while I do it.</p>
       <dl class="impact">
-        <div><dt>R150m</dt><dd>headcount cost savings delivered at MTN</dd></div>
-        <div><dt>R2bn a year</dt><dd>run-and-change IT portfolio whose change I led at Nedbank</dd></div>
-        <div><dt>R70m</dt><dd>budget authority at MultiChoice, including R11m on HR technology and digital content</dd></div>
-        <div><dt>R35m+</dt><dd>budget authority at Omnia, including an R8m core ERP programme</dd></div>
+        <div><dt>75 to under 48 days</dt><dd>time to hire at Omnia after simplifying and automating recruitment</dd></div>
+        <div><dt>70%</dt><dd>of interview scheduling automated in the Workday and Phenom rollout at ABB</dd></div>
+        <div><dt>R150m</dt><dd>headcount cost savings delivered at MTN within an R25m budget</dd></div>
+        <div><dt>12 to 40+ countries</dt><dd>Oracle, SAP SuccessFactors and Workday adopted, not just installed</dd></div>
       </dl>
       <div class="cta">
         <a class="btn primary" href="mailto:vikash.manik@gmail.com">Email me</a>
@@ -207,6 +216,19 @@ footer{color:var(--muted);font-size:.88rem;padding:0 0 40px}
       </div>
     </div>
 
+
+    <section id="approach" aria-labelledby="how-h">
+      <div class="intro">
+        <h2 id="how-h">How I work</h2>
+        <p>Value in the first months, and a platform that is still delivering years later.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Profile the problem</h3><p>Map the process and ask why each step exists. Remove what adds no value before anything is automated, so technology lands on a clean process.</p></li>
+        <li><h3>Prove value early</h3><p>Pick the process where cost, experience or compliance hurts most and fix it fast. At Omnia, that was recruitment: time to hire fell from 75 to under 48 days.</p></li>
+        <li><h3>Build the platform that lasts</h3><p>Turn early wins into a phased roadmap aligned with the enterprise technology agenda, run with Technology as a partner. Get full value from the platforms already paid for.</p></li>
+        <li><h3>Govern and keep it running</h3><p>Trusted data, auditable controls and responsible AI: pilots are scaled or stopped on evidence. People operations stay reliable throughout.</p></li>
+      </ol>
+    </section>
 
     <section id="lifecycle" aria-labelledby="life-h">
       <div class="intro">
@@ -299,7 +321,7 @@ footer{color:var(--muted);font-size:.88rem;padding:0 0 40px}
 
     <div class="contact" id="contact">
       <h2>Let's talk</h2>
-      <p>I'm open to Group CHRO, Chief People Officer, Head of Human Capital and HR enablement roles. Notice period: three months.</p>
+      <p id="open-to">I'm open to Group CHRO, Chief People Officer, Head of Human Capital and HR enablement roles. Notice period: three months.</p>
       <div class="cta" style="margin-top:20px">
         <a class="btn primary" href="mailto:vikash.manik@gmail.com">vikash.manik@gmail.com</a>
         <a class="btn ghost" href="https://www.theoecoach.com" rel="noopener">theoecoach.com</a>
@@ -446,7 +468,7 @@ function applyLens(id){
 }
 
 const start = location.hash.slice(1);
-if (start === "ninety-one") { const f = document.getElementById("ninety-one"); f.hidden = false; f.scrollIntoView(); }
+if (start === "ninety-one") { const f = document.getElementById("ninety-one"); f.hidden = false; document.getElementById("open-to").textContent = "I'm applying for Head of Enablement: Human Capital at Ninety One. Notice period: three months."; f.scrollIntoView(); }
 if (LENSES.some(l => l.id === start && l.id !== "all")) applyLens(start);
 
 /* Theme toggle */
