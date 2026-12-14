@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vikash Manik — Human Capital Executive</title>
+<meta name="description" content="Vikash Manik: Human Capital executive in talent, organisation design, enterprise change and HR technology, with 20+ years across multi-country groups.">
+<meta property="og:title" content="Vikash Manik — Human Capital Executive">
+<meta property="og:description" content="Talent, organisation design, enterprise change and HR technology across 50+ countries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Dark (default), from Ninety One's site: midnight, indigo, orange */
+  --ink:#F4F1EC;
+  --muted:#B3ADC2;
+  --violet:#E0944E;
+  --violet-soft:#211B37;
+  --line:#2E2745;
+  --paper:#05001E;
+  --surface:#0E0828;
+  --on-accent:#05001E;
+  --dim:.32;
+  --measure:68ch;
+  color-scheme:dark;
+}
+/* Light, from Ninety One's print identity: aubergine on warm white */
+:root[data-theme="light"]{
+  --ink:#2A0F20; --muted:#6E5A66; --violet:#521D39; --violet-soft:#F6E9E1;
+  --line:#E8DAD3; --paper:#FFFBF8; --surface:#FFFFFF; --on-accent:#FFFBF8;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Albert Sans",system-ui,sans-serif}
+a{color:var(--violet);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Albert Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem);font-weight:300;letter-spacing:-.01em;color:var(--violet)}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0 0 1em;max-width:var(--measure)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;background:var(--surface);padding:8px 12px;z-index:10}
+
+/* Header */
+header.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.mark{font-weight:600;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.top nav a:hover{color:var(--violet)}
+.theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+
+/* Hero */
+.hero{padding:72px 0 56px}
+.hero{background:var(--violet-soft);margin:0 -24px;padding-left:24px;padding-right:24px;border-radius:0 0 4px 4px}
+.hero h1{font-size:clamp(2.4rem,6.4vw,5.2rem);font-weight:300;letter-spacing:-.02em;max-width:16ch;color:var(--violet)}
+.hero .lede{font-size:1.2rem;color:var(--ink);margin-top:28px;max-width:58ch}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:28px 0 0;padding:0;list-style:none;color:var(--ink);font-size:.98rem}
+.hero .facts li{padding-left:14px;border-left:3px solid var(--violet)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--violet)}
+.btn.primary{background:var(--violet);color:var(--on-accent)}
+.btn.ghost{color:var(--violet)}
+
+
+.impact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:36px 0 0;max-width:none}
+.impact div{border-top:2px solid var(--violet);padding-top:12px}
+.impact dt{font-size:1.6rem;font-weight:300;color:var(--violet);line-height:1.15}
+.impact dd{margin:6px 0 0;font-size:.92rem;color:var(--ink)}
+.fit-table{border-top:1px solid var(--line)}
+.fit-row{display:grid;grid-template-columns:1fr 1.5fr 1.3fr;gap:24px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.fit-row span:first-child{font-weight:600}
+.fit-row span:last-child{color:var(--violet)}
+.fit-head{color:var(--muted);font-size:.85rem}
+.fit-head span:last-child,.fit-head span:first-child{color:var(--muted);font-weight:400}
+@media (max-width:760px){.impact{grid-template-columns:1fr 1fr}.fit-row{grid-template-columns:1fr;gap:4px}.fit-head{display:none}}
+
+.life{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;counter-reset:step}
+.life>li{counter-increment:step;padding:20px 0 20px 44px;border-top:1px solid var(--line);position:relative}
+.life>li::before{content:counter(step);position:absolute;left:0;top:20px;width:28px;height:28px;border:1.5px solid var(--violet);border-radius:50%;display:grid;place-items:center;font-size:.85rem;color:var(--violet)}
+.life h3{margin-bottom:8px}
+.life p{margin:0 0 6px;font-size:.97rem}
+.life b{font-weight:600}
+.refs{list-style:none;margin:0 0 10px;padding:0}
+.refs li{padding:3px 0 3px 14px;position:relative;font-size:.95rem;border:0}
+.refs li::before{content:"";position:absolute;left:0;top:12px;width:6px;height:6px;background:var(--violet);border-radius:1px}
+.life .out{color:var(--violet);margin-top:8px}
+@media (max-width:760px){.life{grid-template-columns:1fr}}
+/* Lens + timeline */
+section{padding:56px 0;border-top:1px solid var(--line)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:end;margin-bottom:28px}
+.intro p{color:var(--muted);margin:0}
+.lenses{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.lens{font:600 .95rem "Albert Sans",sans-serif;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.lens[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:var(--on-accent)}
+.lens .n{font-weight:400;opacity:.75;margin-left:6px}
+.lens-note{color:var(--muted);font-size:.95rem;min-height:1.6em;margin:10px 0 24px}
+
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.role{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 32px;padding:0 0 30px}
+.when{font-size:.9rem;color:var(--muted);padding-top:4px;text-align:right;padding-right:22px}
+.card{position:relative}
+.card::before{content:"";position:absolute;left:-39px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--violet)}
+.role-btn{all:unset;display:block;cursor:pointer;width:100%}
+.role-btn:focus-visible{outline:3px solid var(--violet);outline-offset:4px;border-radius:6px}
+.org{font-weight:600;font-size:1.35rem}
+.title{color:var(--ink);font-weight:600;margin-top:2px}
+.meta{color:var(--muted);font-size:.92rem;margin-top:2px}
+.toggle{display:inline-flex;align-items:center;gap:6px;color:var(--violet);font-size:.9rem;font-weight:600;margin-top:8px}
+.toggle .chev{transition:transform .2s}
+.role.open .toggle .chev{transform:rotate(90deg)}
+.match{display:none;margin-left:8px;color:var(--muted);font-weight:400}
+.filtering .match{display:inline}
+.points{list-style:none;margin:14px 0 0;padding:0;display:none}
+.role.open .points{display:block}
+.points li{position:relative;padding:8px 0 8px 18px;border-top:1px dashed var(--line);max-width:var(--measure);transition:opacity .2s}
+.points li::before{content:"";position:absolute;left:0;top:18px;width:7px;height:7px;background:var(--violet);border-radius:2px}
+.points li strong{color:var(--violet)}
+.filtering .points li:not(.hit){opacity:var(--dim)}
+.filtering .role:not(.has-hit) .card{opacity:.45}
+.filtering .role:not(.has-hit) .card::before{border-color:var(--line)}
+
+/* Supporting sections */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.list{list-style:none;margin:16px 0 0;padding:0}
+.list li{padding:10px 0;border-top:1px solid var(--line)}
+.list li span{display:block;color:var(--muted);font-size:.92rem}
+.contact{background:var(--violet-soft);border-top:none;border-radius:4px;padding:44px;margin:24px 0 56px}
+.contact p{margin-top:12px}
+footer{color:var(--muted);font-size:.88rem;padding:0 0 40px}
+
+@media (max-width:760px){
+  .wrap{padding:0 16px}
+  .hero{padding:48px 16px 40px;margin:0 -16px}
+  .intro,.two{grid-template-columns:1fr;gap:16px}
+  .timeline::before{left:5px}
+  .role{grid-template-columns:1fr;padding-left:28px}
+  .when{text-align:left;padding:0 0 4px}
+  .card::before{left:-29px;top:-21px}
+  .contact{padding:28px 20px}
+  .top nav{gap:12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.lenses,.lens-note,.theme,.top nav,.cta{display:none}.points{display:block!important}.points li{opacity:1!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#">Vikash Manik</a>
+    <nav aria-label="Sections">
+      <a href="#lifecycle">Lifecycle</a>
+      <a href="#career">Career</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Light mode</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <h1>I own the employee lifecycle, and the data that lets leaders run it in real time.</h1>
+      <p class="lede">I'm a Human Capital executive with 20+ years in multi-country groups: Omnia, MultiChoice, ABB, MTN, Nedbank and Grindrod. I've owned recruitment, assessment, performance, talent, learning, B-BBEE compliance and board and GRI reporting as global processes, and built the data management and workflow behind them so leaders make decisions on real-time analysis. My MBA is in Global Digital Transformation and Expansion (cum laude).</p>
+      <dl class="impact">
+        <div><dt>R150m</dt><dd>headcount cost savings delivered at MTN</dd></div>
+        <div><dt>R2bn a year</dt><dd>run-and-change IT portfolio whose change I led at Nedbank</dd></div>
+        <div><dt>R70m</dt><dd>budget authority at MultiChoice, including R11m on HR technology and digital content</dd></div>
+        <div><dt>75 to under 48 days</dt><dd>time to hire at Omnia after automating recruitment</dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn primary" href="mailto:vikash.manik@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/vikash-manik-50890313" rel="noopener">LinkedIn profile</a>
+      </div>
+    </div>
+
+
+    <section id="lifecycle" aria-labelledby="life-h">
+      <div class="intro">
+        <h2 id="life-h">What I own across the employee lifecycle</h2>
+        <p>Each process I've owned and implemented across at least three organisations, the data and workflow underneath it, and what it gives leaders.</p>
+      </div>
+      <ol class="life">
+        <li><h3>Workforce planning</h3><ul class="refs"><li><b>Nedbank:</b> workforce planning for Group IT's R2bn delivery portfolio, including the scarce-skills build</li><li><b>MTN:</b> workforce model for the 22-country transformation, 5,600+ roles</li><li><b>MultiChoice:</b> headcount and cost forecasting across 40+ countries with Group Finance</li><li><b>Grindrod:</b> workforce and cost management across 4 divisions</li></ul><p><b>Data and workflow:</b> integrated workforce tool across payroll, finance, IT access and HCM.</p><p class="out">Skills matched to the delivery portfolio; R150m in headcount savings at MTN.</p></li>
+        <li><h3>Recruitment and onboarding</h3><ul class="refs"><li><b>Omnia:</b> global ATS rollout across 25+ countries with a segmented hiring model</li><li><b>ABB:</b> Workday and Phenom AI recruiting across 16+ countries</li><li><b>Nedbank:</b> end-to-end SAP SuccessFactors across 12+ countries</li><li><b>Grindrod:</b> system owner for recruitment across 4 divisions and 3,000 staff</li></ul><p><b>Data and workflow:</b> ATS compliance, approval automation, AI matching and scheduling.</p><p class="out">Time to hire from 75 to under 48 days; 70% of interview scheduling automated.</p></li>
+        <li><h3>Core HR, payroll and people operations</h3><ul class="refs"><li><b>MultiChoice:</b> Oracle Fusion position management, with SAP finance and Coupa rollouts, across 40+ countries</li><li><b>MTN:</b> system owner, product owner and implementer for the custom Oracle stack across 20+ countries</li><li><b>Nedbank:</b> end-to-end SAP SuccessFactors across 12+ countries</li><li><b>Grindrod:</b> system owner for payroll and the Group Shared Services consolidation</li></ul><p><b>Data and workflow:</b> payroll, finance, procurement and HCM data joined up for budget and cost control.</p><p class="out">One trusted view of headcount and people cost; shared services for 2,000+ staff.</p></li>
+        <li><h3>Performance</h3><ul class="refs"><li><b>MultiChoice:</b> Oracle Fusion performance module across 40+ countries</li><li><b>Nedbank:</b> SAP SuccessFactors performance across 12+ countries</li><li><b>ABB:</b> Workday adoption across 16+ countries</li><li><b>Omnia:</b> enterprise performance model with revised scorecards and LTI link</li><li><b>Grindrod:</b> performance system across 4 divisions</li></ul><p><b>Data and workflow:</b> automated feedback, scorecards and performance audits.</p><p class="out">Objectives aligned from Exco to the front line, with auditable outcomes.</p></li>
+        <li><h3>Talent, assessment and succession</h3><ul class="refs"><li><b>MultiChoice:</b> Oracle Fusion talent and global assessments across 40+ countries</li><li><b>Omnia:</b> global assessment platform and talent framework across 25+ countries</li><li><b>ABB:</b> Copilot-based succession tool (Power Automate, SharePoint) for quarterly reviews</li><li><b>Nedbank:</b> talent reporting for Group IT on SAP SuccessFactors</li></ul><p><b>Data and workflow:</b> psychometric and assessment results linked to HCM talent reviews; succession-readiness analytics.</p><p class="out">C-suite and board visibility of critical-role cover and talent risk.</p></li>
+        <li><h3>Learning and development</h3><ul class="refs"><li><b>MultiChoice:</b> LXP with AI recommendations for 8,000+ staff in 40+ countries, within R70m budget authority</li><li><b>Omnia:</b> LMS and LXP across 25+ countries, with L&amp;D governance alongside Finance</li><li><b>Nedbank:</b> SAP SuccessFactors learning across 12+ countries</li><li><b>Grindrod:</b> L&amp;D and training systems across 4 divisions</li></ul><p><b>Data and workflow:</b> learning delivery tracked against B-BBEE, EE and ESG requirements.</p><p class="out">Training spend that reports on its own compliance and impact.</p></li>
+        <li><h3>Grading, reward and organisation design</h3><ul class="refs"><li><b>Omnia:</b> enterprise job grading and levelling (WTW) across the group</li><li><b>MultiChoice:</b> Oracle Fusion position management and the 40+ country listing operating model</li><li><b>MTN:</b> roles, structures and operating models for HR, SCM, Finance, Marketing and EAM across 22 markets</li><li><b>Grindrod:</b> payroll and reward administration across 4 divisions</li></ul><p><b>Data and workflow:</b> job evaluation workflow for committee ratification; structure analytics.</p><p class="out">Fair, defensible pay and a clear career architecture.</p></li>
+        <li><h3>B-BBEE, employment equity and transformation</h3><ul class="refs"><li><b>MultiChoice:</b> B-BBEE Level 1 across 14 SA entities on a flat budget</li><li><b>Omnia:</b> L&amp;D delivery tracked against B-BBEE and EE requirements</li><li><b>Nedbank:</b> equity and talent reporting for Group IT</li><li>Certified B-BBEE manager (BEESA)</li></ul><p><b>Data and workflow:</b> workforce planning, skills development and EE data management.</p><p class="out">Scorecard gains delivered without extra spend.</p></li>
+        <li><h3>Board, ESG and GRI reporting</h3><ul class="refs"><li><b>MultiChoice:</b> NOMCO, REMCO and Social and Ethics reporting from the Human Capital Strategic Planning Office</li><li><b>Omnia:</b> Remuneration and Nomination and Audit and Risk Committee reporting; HR audits</li><li><b>Nedbank:</b> stand-in for the Chief Transformation Officer on the R2bn IT portfolio</li><li><b>MTN:</b> coached country boards and OpCo executives through structural change</li></ul><p><b>Data and workflow:</b> workforce and cost data integrated with Finance; people metrics for GRI-aligned sustainability reporting.</p><p class="out">Board-ready, auditable people data on demand.</p></li>
+      </ol>
+    </section>
+
+    <section id="ninety-one" class="fit" aria-labelledby="fit-h" hidden>
+      <div class="intro">
+        <h2 id="fit-h">Fit for Head of Enablement: Human Capital</h2>
+        <p>Each requirement in the role, the evidence from my career, and the business outcome it delivered.</p>
+      </div>
+      <div class="fit-table" role="table" aria-label="Requirements mapped to evidence">
+        <div class="fit-row fit-head" role="row"><span role="columnheader">Requirement</span><span role="columnheader">Evidence</span><span role="columnheader">Outcome</span></div>
+        <div class="fit-row" role="row"><span role="cell">Multi-year HC systems strategy and roadmap</span><span role="cell">R70m budget authority at MultiChoice (R11m on HR technology and digital content) and R35m+ at Omnia, including an R8m core ERP programme built from a payroll-only base</span><span role="cell">One governed tech stack per group, funded and sequenced against business priorities</span></div>
+        <div class="fit-row" role="row"><span role="cell">AI strategy and an AI-enabled team</span><span role="cell">Built Copilot and Claude agents with a lean Omnia team for reporting, job evaluation, 360 feedback and structure analysis</span><span role="cell">Enterprise-scale reporting, evaluation and analytics capacity from a lean team</span></div>
+        <div class="fit-row" role="row"><span role="cell">Product owner for HC systems, including Oracle Fusion</span><span role="cell">Oracle Fusion product owner at MultiChoice (performance, talent, learning, position management); system owner, product owner and implementer for MTN's custom Oracle stack (R1bn IT portfolio) and Grindrod's people services and shared-services platform</span><span role="cell">Adopted platforms serving 8,000+ staff in 50+ countries and 22 MTN markets</span></div>
+        <div class="fit-row" role="row"><span role="cell">Global People Hub, data, payroll and benefits interfaces</span><span role="cell">Owned MultiChoice's workforce tool integrating payroll, IT access, finance and HCM data; system owner for Grindrod's payroll, recruitment, performance and training systems and implemented its Group Shared Services consolidation</span><span role="cell">One trusted view of permanent and non-permanent headcount and cost for budget decisions</span></div>
+        <div class="fit-row" role="row"><span role="cell">Lifecycle redesign with automation and agents</span><span role="cell">Re-engineered Omnia recruitment; Workday and Phenom AI at ABB</span><span role="cell">Time to hire from 75 to under 48 days; 70% of interview scheduling automated; about 4 days of screening saved per requisition</span></div>
+        <div class="fit-row" role="row"><span role="cell">Strategic workforce planning</span><span role="cell">Owned workforce planning for Nedbank Group IT's R2bn delivery portfolio, including the scarce-skills build; workforce models for MTN's 22-country transformation</span><span role="cell">The right skills in place to deliver the portfolio, and R150m in headcount savings at MTN</span></div>
+        <div class="fit-row" role="row"><span role="cell">People analytics and predictive insight</span><span role="cell">Built the Human Capital Strategic Planning Office and succession-readiness analytics; piloted a retention model for scarce skills</span><span role="cell">Board-level workforce and cost forecasting, and evidence-based succession decisions</span></div>
+        <div class="fit-row" role="row"><span role="cell">SQL or similar, Power Automate, low-code</span><span role="cell">SQL and citizen development on enterprise dashboards; Power Automate and SharePoint succession tool at ABB</span><span role="cell">Automations built inside the team rather than waiting on IT</span></div>
+        <div class="fit-row" role="row"><span role="cell">Governance, data quality and responsible AI</span><span role="cell">Manage HR audits and report to Audit and Risk and Remuneration Committees; scaled or stopped pilots on evidence</span><span role="cell">Auditable people processes, and AI spend only where it pays back</span></div>
+        <div class="fit-row" role="row"><span role="cell">Lead a people operations and systems team</span><span role="cell">Led a team of 14 at MultiChoice and change practitioners across Nedbank's programme portfolio</span><span role="cell">Delivery at scale with lean teams</span></div>
+        <div class="fit-row" role="row"><span role="cell">Vendors and technology budgets</span><span role="cell">Selected and implemented learning, engagement, assessment and ATS platforms; held R70m budget authority at MultiChoice and R35m+ at Omnia</span><span role="cell">Platforms chosen and adopted for value across 50+ countries</span></div>
+      </div>
+    </section>
+    <section id="career" aria-labelledby="career-h">
+      <div class="intro">
+        <h2 id="career-h">Career evidence</h2>
+        <p>Choose a capability to highlight the matching work in each role. Select a role to open or close its details.</p>
+      </div>
+      <div class="lenses" role="group" aria-label="Highlight by capability" id="lenses"></div>
+      <p class="lens-note" id="lens-note" aria-live="polite"></p>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section id="credentials" aria-labelledby="cred-h">
+      <h2 id="cred-h">Credentials</h2>
+      <div class="two">
+        <div>
+          <h3>Education</h3>
+          <ul class="list">
+            <li>MBA, Global Digital Transformation and Expansion<span>Cum laude</span></li>
+            <li>Honours, Clinical and Industrial Psychology<span>University of KwaZulu-Natal · Dean's Commendation</span></li>
+            <li>Bachelor of Social Science, Psychology<span>University of KwaZulu-Natal</span></li>
+            <li>Executive leadership programmes<span>Duke University and GIBS (General Management)</span></li>
+          </ul>
+          <h3 style="margin-top:32px">Certifications</h3>
+          <ul class="list">
+            <li>PROSCI Certified Change and Adoption Manager (ADKAR)</li>
+            <li>ICF Executive Coaching Certificate (GIBS, ACC track)</li>
+            <li>B-BBEE Certified Manager (BEESA)</li>
+            <li>Project Management Professional (PMP) and Scrum</li>
+            <li>Certified Facilitator, Leadership and Culture Change</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Recognition</h3>
+          <ul class="list">
+            <li>Top 100 HR Professionals<span>HR World Summit, 2026</span></li>
+            <li>Coaching Excellence, for work at ABB<span>World HRD Congress, 2025</span></li>
+            <li>Top HR Professional, South Africa<span>World HRD Congress, 2024</span></li>
+            <li>Coaching Startup Award, South Africa<span>2024</span></li>
+            <li>Africa HRD Employer Branding Award<span>2022</span></li>
+            <li>Top 50 L&amp;D Teams Globally<span>Oncon</span></li>
+          </ul>
+          <h3 style="margin-top:32px">Tools I work in</h3>
+          <ul class="list">
+            <li>Oracle Fusion, Workday, SAP SuccessFactors</li>
+            <li>Copilot and Claude agents, Power Automate, RPA</li>
+            <li>SQL, enterprise dashboards and citizen development</li>
+            <li>ATS and RPO platforms, Phenom, learning experience platforms</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="contact" id="contact">
+      <h2>Let's talk</h2>
+      <p>I'm open to Group CHRO, Chief People Officer, Head of Human Capital and HR enablement roles. Notice period: three months.</p>
+      <div class="cta" style="margin-top:20px">
+        <a class="btn primary" href="mailto:vikash.manik@gmail.com">vikash.manik@gmail.com</a>
+        <a class="btn ghost" href="https://www.theoecoach.com" rel="noopener">theoecoach.com</a>
+      </div>
+    </div>
+  </main>
+  <footer>© <span id="yr"></span> Vikash Manik. Based in Johannesburg, South Africa.</footer>
+</div>
+
+<script>
+const LENSES = [
+  {id:"all",  label:"All work"},
+  {id:"ai",   label:"AI and automation"},
+  {id:"tech", label:"HR technology and data"},
+  {id:"talent", label:"Talent and succession"},
+  {id:"org",  label:"Organisation design and change"},
+  {id:"gov",  label:"Governance and reward"}
+];
+
+const ROLES = [
+  {org:"Omnia Group", title:"Group Head: Talent", when:"Nov 2024 – now",
+   meta:"Johannesburg · 27 countries · Mining, Agriculture and Chemicals · R35m+ budget, including an R8m core ERP",
+   points:[
+    {t:["ai"], h:"AI built into the Human Capital operating model.", d:"Copilot and Claude agents and workflow automation for board reporting, job evaluation, performance feedback and organisation analytics, giving a lean centre of expertise enterprise-scale capacity."},
+    {t:["ai","tech"], h:"Time to hire cut from 75 to under 48 days.", d:"Segmented hiring model with ATS compliance, multi-tier approval automation, AI candidate matching and Exco dashboards."},
+    {t:["tech","gov"], h:"Group HR technology strategy across 25+ countries.", d:"Global LMS and LXP, ATS and assessment rollouts, and the R8m core ERP programme within R35m+ of budget authority, standardising processes, controls and people data from a payroll-only base."},
+    {t:["gov"], h:"Auditable people processes.", d:"Manage internal and external HR audits; established people reporting to the Remuneration and Nomination Committee, Audit and Risk Committee and Group Exco."},
+    {t:["gov","talent"], h:"Fair, defensible pay.", d:"Enterprise owner of job grading (WTW methodology), underpinning pay parity, pay compliance and career paths."},
+    {t:["talent"], h:"Visibility of talent risk.", d:"Succession planning, talent-risk profiling and critical-skills pipelines, plus a performance model with a revised scorecard and LTI link."},
+    {t:["org"], h:"Leaner support functions.", d:"Refined operating models for Mining, Shared Services, centres of expertise and business partnering for the Group COO and CEO."}
+   ]},
+  {org:"ABB African Cluster", title:"Organisational Effectiveness Coach (via The OE Coach)", when:"Feb 2024 – Oct 2024",
+   meta:"14+ countries, extended to a global remit",
+   points:[
+    {t:["ai","tech"], h:"Workday across 16+ countries; 70% of interview scheduling automated.", d:"As change lead and SME for Workday and Phenom AI, also saved about 4 days of screening per requisition for roles with 400+ applicants."},
+    {t:["ai","talent"], h:"Quarterly talent reviews led by line managers.", d:"Drove adoption of the EMEA Copilot-based succession tool on Power Automate and SharePoint, with successor dashboards built from the data."},
+    {t:["org"], h:"Global readiness for change.", d:"Selected to lead change impact analysis for China, Hong Kong, Taiwan, South Korea, Saudi Arabia and Estonia."},
+    {t:["talent"], h:"In-house coaching capability.", d:"Built internal coaching and delivered executive coaching across 14+ countries."}
+   ]},
+  {org:"MultiChoice Group", title:"Executive Head: Human Capital Talent", when:"Jun 2018 – Feb 2024",
+   meta:"Johannesburg · 50+ countries · team of 14 · R70m budget, including R11m on HR technology",
+   points:[
+    {t:["tech","gov"], h:"R70m budget authority across 40+ countries.", d:"Including R11m on HR technology and digital content. Oracle Fusion product owner for performance, talent, learning and position management, alongside SAP finance, Coupa, LXP and global assessment rollouts."},
+    {t:["tech","ai"], h:"Upskilling reach for 8,000+ staff.", d:"Upgraded the LMS to a learning experience platform with an AI recommendation engine, and deployed a global engagement platform with AI listening and analytics."},
+    {t:["tech","gov"], h:"One trusted view of workforce cost.", d:"Enterprise owner of a tool integrating payroll, IT access, finance and HCM data to profile headcount and cost across every country."},
+    {t:["gov"], h:"Board-ready workforce forecasting.", d:"Built the Human Capital Strategic Planning Office with Group Finance, reporting to NOMCO, REMCO and the Social and Ethics Committee; deputised for the CPO at Group Exco."},
+    {t:["talent"], h:"Succession readiness across 50+ countries.", d:"Linked psychometric reports to HCM talent reviews to give the C-suite and board visibility of critical-role cover."},
+    {t:["org"], h:"Listing and separation targets met for both boards.", d:"Led the 40+ country operating model and change programme across 13 entities for the separation from Naspers; designed the Showmax joint-venture launch model."},
+    {t:["org","talent"], h:"B-BBEE Level 1 on a flat budget.", d:"Delivered across 14 SA entities through workforce planning and skills development, while embedding a new culture framework through listing."}
+   ]},
+  {org:"Nedbank Group", title:"Head: Change and Transformation, Group IT", when:"2015 – Jun 2018",
+   meta:"Stand-in for the Chief Transformation Officer, Group Technology",
+   points:[
+    {t:["org","gov"], h:"Change for an R2bn-a-year IT portfolio.", d:"Built the Group IT Change Office from scratch and led change for all of the bank's IT initiatives, run and change, including core banking modernisation."},
+    {t:["talent","org"], h:"Skills to deliver the IT portfolio.", d:"Owned workforce planning for Group IT's delivery portfolio, including the build of scarce technology skills."},
+    {t:["tech"], h:"SAP SuccessFactors, end to end, across 12+ countries.", d:"Led the implementation and adoption, with workforce cost governance and equity and talent reporting."},
+    {t:["org"], h:"Operating models for digital banking.", d:"Redesigned Group IT and Retail Banking operating models and built the case for the Digital Innovation division."}
+   ]},
+  {org:"MTN Group", title:"Global Workforce and Change Lead", when:"2013 – Nov 2015",
+   meta:"22 markets across Africa and the Middle East · R1bn IT spend portfolio",
+   points:[
+    {t:["org","gov"], h:"R150m in headcount cost savings delivered.", d:"Designed and led the 22-country change office for the workforce transformation across HR, SCM, Finance, Marketing and EAM, affecting 5,600+ employees, within an R25m budget."},
+    {t:["tech","org"], h:"Oracle adopted across 20+ countries.", d:"System owner, product owner and implementer for the custom Oracle stack, within an R1bn IT spend portfolio."},
+    {t:["org","talent"], h:"Operating models for 22 markets.", d:"Designed HR, SCM, Finance, Marketing and EAM operating models, redefining roles, structures and workforce composition."}
+   ]},
+  {org:"Standard Bank Group", title:"Strategic Programme Manager, CIO Office", when:"2012 – 2013", meta:"Group Technology",
+   points:[
+    {t:["org","tech"], h:"One change standard for all technology programmes.", d:"Designed the change methodology and the Group Technology operating model for the Office of the Group CIO."}
+   ]},
+  {org:"Grindrod Limited", title:"Divisional HR Head, Logistics", when:"2009 – 2012", meta:"4 divisions · 3,000 staff · R55m budget",
+   points:[
+    {t:["gov","tech","talent"], h:"Reliable people services for 3,000 staff.", d:"System owner for payroll, recruitment, performance and L&D training systems, plus industrial relations, with a team of 7."},
+    {t:["org","tech"], h:"Shared services for 2,000+ staff.", d:"Implemented the merger of multi-company back offices into Group Shared Services across 4 divisions."}
+   ]},
+  {org:"Deloitte Consulting and Accenture", title:"Management Consultant", when:"2005 – 2009", meta:"South Africa",
+   points:[
+    {t:["org"], h:"Consulting foundation.", d:"Restructures, operating model design, M&A integration and change, including the PMO for a major retail front-office transformation."}
+   ]}
+];
+
+const tl = document.getElementById("timeline");
+const lensBox = document.getElementById("lenses");
+const note = document.getElementById("lens-note");
+
+ROLES.forEach((r, i) => {
+  const li = document.createElement("li");
+  li.className = "role" + (i < 2 ? " open" : "");
+  const pid = "pts-" + i;
+  li.innerHTML = `
+    <div class="when">${r.when}</div>
+    <div class="card">
+      <button class="role-btn" aria-expanded="${i < 2}" aria-controls="${pid}">
+        <div class="org">${r.org}</div>
+        <div class="title">${r.title}</div>
+        <div class="meta">${r.meta}</div>
+        <span class="toggle"><span class="chev" aria-hidden="true">›</span><span class="tl">${i < 2 ? "Hide details" : "Show details"}</span><span class="match"></span></span>
+      </button>
+      <ul class="points" id="${pid}">
+        ${r.points.map(p => `<li data-t="${p.t.join(" ")}"><strong>${p.h}</strong> ${p.d}</li>`).join("")}
+      </ul>
+    </div>`;
+  li.querySelector(".role-btn").addEventListener("click", () => setOpen(li, !li.classList.contains("open")));
+  tl.appendChild(li);
+});
+
+function setOpen(li, open){
+  li.classList.toggle("open", open);
+  const b = li.querySelector(".role-btn");
+  b.setAttribute("aria-expanded", open);
+  li.querySelector(".tl").textContent = open ? "Hide details" : "Show details";
+}
+
+LENSES.forEach(l => {
+  const count = l.id === "all" ? null : ROLES.reduce((n, r) => n + r.points.filter(p => p.t.includes(l.id)).length, 0);
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "lens"; b.dataset.lens = l.id;
+  b.setAttribute("aria-pressed", l.id === "all");
+  b.innerHTML = l.label + (count ? `<span class="n">${count}</span>` : "");
+  b.addEventListener("click", () => applyLens(l.id));
+  lensBox.appendChild(b);
+});
+
+function applyLens(id){
+  lensBox.querySelectorAll(".lens").forEach(b => b.setAttribute("aria-pressed", b.dataset.lens === id));
+  const filtering = id !== "all";
+  tl.classList.toggle("filtering", filtering);
+  let total = 0, roles = 0;
+  tl.querySelectorAll(".role").forEach(li => {
+    const pts = li.querySelectorAll(".points li");
+    let hits = 0;
+    pts.forEach(p => {
+      const hit = filtering && p.dataset.t.split(" ").includes(id);
+      p.classList.toggle("hit", hit);
+      if (hit) hits++;
+    });
+    li.classList.toggle("has-hit", hits > 0);
+    li.querySelector(".match").textContent = hits ? `· ${hits} match${hits > 1 ? "es" : ""}` : "";
+    if (filtering) setOpen(li, hits > 0);
+    total += hits; if (hits) roles++;
+  });
+  const label = LENSES.find(l => l.id === id).label;
+  note.textContent = filtering ? `${label}: ${total} examples across ${roles} roles.` : "";
+  try { history.replaceState(null, "", filtering ? "#" + id : location.pathname); } catch(e) {}
+}
+
+const start = location.hash.slice(1);
+if (start === "ninety-one") { const f = document.getElementById("ninety-one"); f.hidden = false; f.scrollIntoView(); }
+if (LENSES.some(l => l.id === start && l.id !== "all")) applyLens(start);
+
+/* Theme toggle */
+const root = document.documentElement, tbtn = document.getElementById("theme");
+function isDark(){ return root.dataset.theme !== "light"; }
+function label(){ tbtn.textContent = isDark() ? "Light mode" : "Dark mode"; }
+try { const s = localStorage.getItem("theme"); if (s) root.dataset.theme = s; } catch(e) {}
+label();
+tbtn.addEventListener("click", () => {
+  root.dataset.theme = isDark() ? "light" : "dark";
+  try { localStorage.setItem("theme", root.dataset.theme); } catch(e) {}
+  label();
+});
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
